@@ -1,0 +1,7 @@
+{
+  "name": "Armstrong Tech",
+  "description": "Application ultra-premium ARMSTRONG TECH 6.0 avec refonte visuelle complète style App Store iOS 26, verre liquide interactif, haptiques tactiles et logo premium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
